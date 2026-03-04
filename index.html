@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ShopSmart Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <h1>ShopSmart</h1>
+
+  <section class="search-section">
+    <input id="searchInput" type="text" placeholder="Search products..." />
+  </section>
+
+  <section class="products" id="productList">
+    <div class="product-card">
+      <h2 class="product-name">Wireless Mouse</h2>
+      <p class="price">₱799</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <h2 class="product-name">Mechanical Keyboard</h2>
+      <p class="price">₱2,499</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+  </section>
+
+  <section class="cart">
+    <h2>Cart</h2>
+    <ul id="cartItems"></ul>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
